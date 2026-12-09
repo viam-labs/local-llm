@@ -45,6 +45,6 @@ pymongo==4.18.1
 typing-extensions==4.16.0
     # via llama-cpp-python
     # via viam-sdk
-viam-sdk==0.85.2
+viam-sdk==0.86.0
     # via chat-service-api
     # via local-llm
